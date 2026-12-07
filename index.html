@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel Cau — Software & Generative AI Engineer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B0C0E' stroke='%232A2F37' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23CCD5DE' font-family='sans-serif' font-weight='700' font-size='14'%3EGC%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Engenheiro de Software & IA Generativa — Python, RAG, Agentes de IA, MCP, SQL, Azure OpenAI, Copilot Studio & Power Platform. Cases em produção e projetos open-source." />
+  <meta property="og:title" content="Gabriel Cau — Software & Generative AI Engineer" />
+  <meta property="og:description" content="Python, RAG, AI Agents, MCP, SQL, Azure OpenAI, Copilot Studio & Power Platform. -75% custos operacionais em produção." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gabrielcau.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>gabrielcau<span class="muted">.com</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#cases" data-i18n="nav_cases">Cases</a>
+        <a href="#projetos" data-i18n="nav_projects">Projetos</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#credenciais" data-i18n="nav_creds">Formação</a>
+        <a href="#contato" data-i18n="nav_contact">Contato</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+        <a href="https://www.linkedin.com/in/gabrielcau/" target="_blank" rel="noopener" class="btn btn-sm btn-primary" data-track="nav_linkedin">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="status-pill">
+        <span class="pulse"></span>
+        <span data-i18n="hero_pill">Disponibilidade imediata CLT · Remoto, Híbrido ou Presencial (mudança imediata)</span>
+      </div>
+
+      <h1 class="hero-title">
+        Gabriel Cau
+        <span class="gradient-text" data-i18n="hero_role">Engenheiro de Software &amp; IA Generativa</span>
+      </h1>
+
+      <p class="hero-sub" data-i18n="hero_sub">
+        Construo sistemas de <strong>IA Generativa em produção</strong> com <strong>Python, RAG, Agentes de IA, MCP e SQL</strong>, além de soluções corporativas no ecossistema <strong>Microsoft (Azure OpenAI, Copilot Studio e Power Platform)</strong> — sempre com governança (RBAC/LGPD), avaliação (Evals) e controle de custos (FinOps).
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#projetos" class="btn btn-primary" data-i18n="cta_projects">Ver Projetos no GitHub</a>
+        <a href="https://github.com/GabrielPVCau" target="_blank" rel="noopener" class="btn btn-ghost" data-track="hero_github">GitHub</a>
+        <a href="https://www.linkedin.com/in/gabrielcau/" target="_blank" rel="noopener" class="btn btn-ghost" data-track="hero_linkedin">LinkedIn</a>
+        <a href="mailto:contato@gabrielcau.com" class="btn btn-ghost" data-track="hero_email">contato@gabrielcau.com</a>
+      </div>
+
+      <!-- Proof Strip -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value">-75%</div>
+          <div class="metric-label" data-i18n="m1_label">Custos operacionais em plataforma B2B de IA (Databricks + RAG + MCP)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">~4 anos</div>
+          <div class="metric-label" data-i18n="m2_label">Engenharia de Software &amp; Dados (~2 anos focados em GenAI em produção)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">4 marcas</div>
+          <div class="metric-label" data-i18n="m3_label">Projeto corporativo nacional (Copilot Studio + Power Platform + Azure OpenAI)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">4x Top 4</div>
+          <div class="metric-label" data-i18n="m4_label">Hackathons premiados (1º Gov. Corporativa, 1º HackaSUN, 3º Hackabee, 4º AgroHub)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Production Cases -->
+    <section id="cases" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="cases_eyebrow">IMPACTO EM PRODUÇÃO</span>
+        <h2 data-i18n="cases_title">Cases Reais Entregues</h2>
+        <p class="section-desc" data-i18n="cases_desc">Sistemas rodando em operação real — do levantamento com áreas de negócio até governança, testes e observabilidade.</p>
+      </div>
+
+      <div class="cases-grid">
+        <article class="card case-card">
+          <div class="card-top">
+            <span class="tag tag-ai">GenAI · Agentes · Dados</span>
+            <span class="period">nov/2024 – Atual</span>
+          </div>
+          <h3 data-i18n="c1_title">Plataforma de IA para Operação de Campo B2B</h3>
+          <p class="company" data-i18n="c1_role">Setor de Construção Civil · Engenheiro de IA &amp; Soluções</p>
+          <p class="card-text" data-i18n="c1_text">
+            Operação comercial antes dispersa em WhatsApp e planilhas manuais. Estruturei aplicação centralizada com autenticação RBAC/LGPD, chat conectado a <strong>Databricks + SQL + RAG + Azure OpenAI</strong> e desenvolvi <strong>servidores MCP (Model Context Protocol)</strong> para plugar a base corporativa em múltiplos clientes de IA — reduzindo em <strong>75% os custos operacionais</strong> da frente atendida.
+          </p>
+          <div class="chips">
+            <span>Python</span><span>Databricks</span><span>SQL</span><span>RAG</span><span>Azure OpenAI</span><span>MCP</span><span>RBAC / LGPD</span>
+          </div>
+        </article>
+
+        <article class="card case-card">
+          <div class="card-top">
+            <span class="tag tag-ms">Microsoft · Copilot · Power Platform</span>
+            <span class="period">abr/2024 – out/2024</span>
+          </div>
+          <h3 data-i18n="c2_title">Solução Corporativa Nacional (4 Marcas · Centenas de Usuários)</h3>
+          <p class="company" data-i18n="c2_role">Setor de Bens de Consumo &amp; Beleza · Engenheiro de Software</p>
+          <p class="card-text" data-i18n="c2_text">
+            Projeto de alcance nacional atendendo centenas de usuários no Brasil. Construí e administrei a plataforma de rateio e governança no ecossistema Microsoft com <strong>Power Platform, Copilot Studio, Azure OpenAI, Power BI e Teams</strong> (RBAC por perfil), eliminando dezenas de planilhas dispersas e reduzindo drasticamente reuniões e suporte operacional.
+          </p>
+          <div class="chips">
+            <span>Copilot Studio</span><span>Power Platform</span><span>Power Automate</span><span>Azure OpenAI</span><span>Power BI</span><span>Teams</span><span>RBAC</span>
+          </div>
+        </article>
+
+        <article class="card case-card">
+          <div class="card-top">
+            <span class="tag tag-data">Software · Dados · B2B</span>
+            <span class="period">mar/2022 – fev/2025</span>
+          </div>
+          <h3 data-i18n="c3_title">Sistema Automatizado de Gestão &amp; Análise de Estoque</h3>
+          <p class="company" data-i18n="c3_role">Setor de Varejo B2B · Desenvolvedor de Dados &amp; Soluções</p>
+          <p class="card-text" data-i18n="c3_text">
+            Levantamento presencial em clientes B2B do varejo e desenvolvimento de sistema automatizado de controle e previsão de estoque em <strong>Python, SQL, APIs REST e Power BI</strong> — mantido em produção até hoje, substituindo controles manuais em planilhas.
+          </p>
+          <div class="chips">
+            <span>Python</span><span>SQL</span><span>APIs REST</span><span>Power BI</span><span>ETL</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Open Source Projects -->
+    <section id="projetos" class="section container">
+      <div class="section-head section-head-row">
+        <div>
+          <span class="eyebrow" data-i18n="proj_eyebrow">CÓDIGO VERIFICÁVEL</span>
+          <h2 data-i18n="proj_title">Projetos Públicos no GitHub</h2>
+          <p class="section-desc" data-i18n="proj_desc">Repositórios com Docker, testes automatizados, CI verde no GitHub Actions, diagramas Mermaid e ADRs.</p>
+        </div>
+        <div class="filter-group" role="tablist" aria-label="Filtrar projetos">
+          <button class="filter-btn active" data-filter="all" type="button" data-i18n="f_all">Todos (6)</button>
+          <button class="filter-btn" data-filter="ai" type="button" data-i18n="f_ai">IA, RAG &amp; Agentes</button>
+          <button class="filter-btn" data-filter="eng" type="button" data-i18n="f_eng">Engenharia &amp; Ferramentas</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="card project-card" data-category="ai">
+          <div class="card-top">
+            <span class="tag tag-ai">Python · FastAPI · Docker · CI ✓</span>
+            <span class="version">v1.0.0</span>
+          </div>
+          <h3>enterprise-rag-sql-copilot-lgpd</h3>
+          <p class="card-text" data-i18n="p1_text">
+            Arquitetura de referência para <strong>RAG + SQL Copilot</strong> corporativo com mascaramento determinístico de PII (<strong>LGPD</strong>) na borda antes da LLM, <strong>RBAC</strong> <em>least-privilege</em>, bloqueio de prompt injection, <strong>FinOps Evals</strong> e trilha JSONL.
+          </p>
+          <div class="tradeoff" data-i18n="p1_tradeoff">
+            <strong>Trade-off documentado (ADR):</strong> mascaramento determinístico pré-LLM garante zero vazamento de CPF/CNPJ/e-mail com latência &lt;3ms vs. anonimização por LLM.
+          </div>
+          <div class="chips">
+            <span>Python</span><span>RAG</span><span>SQL Copilot</span><span>LGPD</span><span>RBAC</span><span>Evals</span><span>Pytest</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/GabrielPVCau/enterprise-rag-sql-copilot-lgpd" target="_blank" rel="noopener" class="link-primary" data-track="repo_rag">Ver Código &amp; ADR →</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="ai">
+          <div class="card-top">
+            <span class="tag tag-ms">Azure · AWS · GCP · FinOps · CI ✓</span>
+            <span class="version">v1.0.0</span>
+          </div>
+          <h3>azure-multicloud-ai-finops-studio</h3>
+          <p class="card-text" data-i18n="p2_text">
+            Simulador <strong>FinOps &amp; TCO/ROI (12 meses)</strong> comparando <strong>Azure AI Foundry / OpenAI, AWS Bedrock e GCP Vertex AI</strong> (<em>Build vs. Managed LLMs</em>), com geração automática de diagramas Mermaid e estimativa executiva de payback.
+          </p>
+          <div class="tradeoff" data-i18n="p2_tradeoff">
+            <strong>Trade-off documentado (ADR):</strong> ponto de equilíbrio entre APIs gerenciadas por token vs. GPU dedicada conforme volume diário e SLA.
+          </div>
+          <div class="chips">
+            <span>Python</span><span>FastAPI</span><span>Azure</span><span>AWS</span><span>GCP</span><span>FinOps</span><span>Docker</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/GabrielPVCau/azure-multicloud-ai-finops-studio" target="_blank" rel="noopener" class="link-primary" data-track="repo_finops">Ver Código &amp; ADR →</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="ai">
+          <div class="card-top">
+            <span class="tag tag-ai">Python · Prompt Eng · Benchmarks · CI ✓</span>
+            <span class="version">MIT</span>
+          </div>
+          <h3>markdown-prompt-vault-manager</h3>
+          <p class="card-text" data-i18n="p3_text">
+            Gerenciador local-first de <strong>Engenharia de Prompts</strong> em Markdown (compatível com Git/Obsidian) com indexação em background, gravação atômica, múltiplos vaults, testes automatizados, Ruff e <strong>benchmarks de performance</strong>.
+          </p>
+          <div class="chips">
+            <span>Python</span><span>Prompt Engineering</span><span>Pytest</span><span>Ruff</span><span>Benchmarks</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/GabrielPVCau/markdown-prompt-vault-manager" target="_blank" rel="noopener" class="link-primary" data-track="repo_prompts">Ver Código →</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="ai">
+          <div class="card-top">
+            <span class="tag tag-ai">Python · AI Agents · 7 Test Suites · CI ✓</span>
+            <span class="version">MIT</span>
+          </div>
+          <h3>ai-agent-session-exporter</h3>
+          <p class="card-text" data-i18n="p4_text">
+            Ferramenta de <strong>observabilidade e auditoria</strong> que varre sessões locais de agentes de IA, sanitiza metadados internos e exporta o histórico em Markdown limpo — com tipagem estrita (Pyright) e <strong>7 suítes de testes</strong>.
+          </p>
+          <div class="chips">
+            <span>Python</span><span>AI Agents</span><span>Observability</span><span>Pyright</span><span>Pytest</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/GabrielPVCau/ai-agent-session-exporter" target="_blank" rel="noopener" class="link-primary" data-track="repo_agents">Ver Código →</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="eng">
+          <div class="card-top">
+            <span class="tag tag-eng">Go · PostgreSQL · Docker · CI ✓</span>
+            <span class="version">MIT</span>
+          </div>
+          <h3>go-ledger-api</h3>
+          <p class="card-text" data-i18n="p5_text">
+            API financeira de alta performance em <strong>Go</strong> seguindo Clean Architecture, com PostgreSQL, migrations versionadas, Makefile, <strong>testes E2E e stress tests</strong> em ambiente Docker.
+          </p>
+          <div class="chips">
+            <span>Go</span><span>PostgreSQL</span><span>Clean Architecture</span><span>Docker</span><span>Stress Tests</span>
+          </div>
+          <div class="card-links">
+            <a href="https://github.com/GabrielPVCau/go-ledger-api" target="_blank" rel="noopener" class="link-primary" data-track="repo_go">Ver Código →</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-category="eng">
+          <div class="card-top">
+            <span class="tag tag-eng">JavaScript · Mermaid.js · Live Demo</span>
+            <span class="version">MIT</span>
+          </div>
+          <h3>mermaid-studio</h3>
+          <p class="card-text" data-i18n="p6_text">
+            Editor interativo em tempo real para <strong>diagramas de arquitetura Mermaid.js</strong> (templates de RAG/LGPD, FinOps, MCP e C4), com exportação PNG 2x/SVG, zoom/pan e compartilhamento por URL.
+          </p>
+          <div class="chips">
+            <span>JavaScript</span><span>Mermaid.js</span><span>SVG / PNG</span><span>GitHub Pages</span>
+          </div>
+          <div class="card-links">
+            <a href="https://gabrielpvcau.github.io/mermaid-studio/" target="_blank" rel="noopener" class="link-live" data-track="demo_mermaid">Abrir Demo ao Vivo ↗</a>
+            <a href="https://github.com/GabrielPVCau/mermaid-studio" target="_blank" rel="noopener" class="link-muted" data-track="repo_mermaid">Código</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section id="stack" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="stack_eyebrow">ARSENAL TÉCNICO</span>
+        <h2 data-i18n="stack_title">Stack em 4 Pilares</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="card stack-card">
+          <h3 data-i18n="s1_title">IA Generativa &amp; Agentes</h3>
+          <p>LLMs em produção, RAG, Agentes / Multi-agentes, MCP (Model Context Protocol), Prompt Engineering, Tool Calling, Guardrails &amp; Evals.</p>
+        </div>
+        <div class="card stack-card">
+          <h3 data-i18n="s2_title">Engenharia &amp; Dados</h3>
+          <p>Python, FastAPI, APIs REST, Webhooks, SQL, Databricks, Go, Docker, Git/GitHub, Pytest &amp; GitHub Actions (CI/CD).</p>
+        </div>
+        <div class="card stack-card">
+          <h3 data-i18n="s3_title">Microsoft &amp; Automação</h3>
+          <p>Azure OpenAI, Microsoft Azure, Copilot Studio, Power Platform (Power Automate, Power BI), Microsoft Teams &amp; automação de processos.</p>
+        </div>
+        <div class="card stack-card">
+          <h3 data-i18n="s4_title">Governança, FinOps &amp; Negócio</h3>
+          <p>LGPD (mascaramento de PII), RBAC least-privilege, FinOps (custo de tokens e latência), levantamento direto com stakeholders e métricas de ROI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Awards -->
+    <section id="credenciais" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="creds_eyebrow">FORMAÇÃO &amp; RECONHECIMENTOS</span>
+        <h2 data-i18n="creds_title">Base Acadêmica &amp; Competições</h2>
+      </div>
+
+      <div class="creds-grid">
+        <div class="card">
+          <h3 data-i18n="edu_title">Formação Acadêmica</h3>
+          <ul class="clean-list">
+            <li>
+              <strong>Mestrado em Informática (PPGI)</strong> — UTFPR <span class="muted">(2026 – 2028)</span>
+              <div class="sub-note" data-i18n="edu_msc">Modalidade flexível/assíncrona, 100% compatível com jornada CLT em horário comercial.</div>
+            </li>
+            <li>
+              <strong>Bacharelado em Engenharia de Software</strong> — UTFPR <span class="muted">(2020 – 2025)</span>
+              <div class="sub-note" data-i18n="edu_tcc">TCC: Ferramenta de Autoria Estruturada de Prompts em 14 etapas para LLMs.</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 data-i18n="awards_title">Hackathons &amp; Certificados</h3>
+          <ul class="clean-list">
+            <li><strong>1º Lugar Geral</strong> — Hackathon de Governança Corporativa <span class="muted">(ProcessCollect · Python/Grafos)</span></li>
+            <li><strong>1º Lugar</strong> — Ideathon HackaSUN</li>
+            <li><strong>3º Lugar</strong> — Hackabee 2024</li>
+            <li><strong>4º Lugar</strong> — Hackathon AgroHub <span class="muted">(LLMs + APIs REST)</span></li>
+            <li><strong>Certificados:</strong> Model Context Protocol (MCP) · Introduction to Evals · Claude Code in Action · BigQuery Insights · API Beginner Path</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contato" class="section container">
+      <div class="contact-box">
+        <div>
+          <span class="eyebrow" data-i18n="contact_eyebrow">VAMOS CONVERSAR</span>
+          <h2 data-i18n="contact_title">Aberto a desafios em Engenharia de Software, IA Generativa &amp; Microsoft</h2>
+          <p class="section-desc" data-i18n="contact_desc">
+            Disponibilidade imediata para contratação CLT — Remoto, Híbrido ou Presencial com mudança imediata para São Paulo, Paraná, Minas Gerais ou outros polos.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="https://www.linkedin.com/in/gabrielcau/" target="_blank" rel="noopener" class="btn btn-primary" data-track="footer_linkedin">Falar no LinkedIn</a>
+          <a href="mailto:contato@gabrielcau.com" class="btn btn-ghost" data-track="footer_email">contato@gabrielcau.com</a>
+          <a href="https://github.com/GabrielPVCau" target="_blank" rel="noopener" class="btn btn-ghost" data-track="footer_github">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Gabriel Cau</span>
+    <span class="muted">gabrielcau.com · GitHub · LinkedIn</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
