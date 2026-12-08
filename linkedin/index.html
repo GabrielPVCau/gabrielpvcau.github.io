@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta http-equiv="refresh" content="1;url=https://www.linkedin.com/in/gabrielcau/" />
+  <title>Redirecting…</title>
+  <style>body{margin:0;background:#0B0C0E;color:#8B97A6;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;font-size:13px}a{color:#A6B4C2}</style>
+  <script>
+    (function () {
+      var dest = 'https://www.linkedin.com/in/gabrielcau/';
+      var endpoint = 'https://gabrielcau-metrics.gabrieldepvc.workers.dev/track';
+      try {
+        var vaga = new URLSearchParams(window.location.search).get('v') || 'direto';
+        var payload = JSON.stringify({ vaga: vaga, target: 'linkedin' });
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon(endpoint, new Blob([payload], { type: 'application/json' }));
+        } else {
+          fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: payload, keepalive: true }).catch(function () {});
+        }
+      } catch (e) {}
+      setTimeout(function () { window.location.replace(dest); }, 80);
+    })();
+  </script>
+</head>
+<body><p>Redirecionando para <a href="https://www.linkedin.com/in/gabrielcau/">LinkedIn</a>…</p></body>
+</html>
