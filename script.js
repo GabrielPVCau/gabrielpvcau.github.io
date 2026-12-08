@@ -91,8 +91,31 @@ langToggle.addEventListener('click', () => {
   });
 });
 
-// Preserve ?v=<company> query parameter in sessionStorage for future analytics/worker hooks
+// Capture ?v=<company>, clean URL bar, and send lightweight telemetry to Cloudflare Worker
+const METRICS_ENDPOINT = 'https://gabrielcau-metrics.gabrieldepvc.workers.dev/track';
 const params = new URLSearchParams(window.location.search);
-if (params.get('v')) {
-  sessionStorage.setItem('ref_vaga', params.get('v'));
+const paramVaga = params.get('v');
+if (paramVaga) {
+  sessionStorage.setItem('ref_vaga', paramVaga);
+  try {
+    const cleanUrl = window.location.pathname + window.location.hash;
+    window.history.replaceState({}, '', cleanUrl);
+  } catch {}
 }
+
+function sendMetric(target) {
+  try {
+    const vaga = sessionStorage.getItem('ref_vaga') || 'direto';
+    fetch(METRICS_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ vaga, target }),
+      keepalive: true,
+    }).catch(() => {});
+  } catch {}
+}
+
+sendMetric('pageview');
+document.querySelectorAll('[data-track]').forEach((el) => {
+  el.addEventListener('click', () => sendMetric(el.getAttribute('data-track') || 'click'));
+});
